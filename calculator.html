@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+
+
+<style>
+
+	
+	
+   .calculator{
+   	width: 50%;
+   	height: 400px;
+   	border:1px solid black;
+margin-left: 20%;
+margin-top:6%;
+
+   }
+
+
+
+   #display{
+   	width:90%;
+   	margin: 15px 30px;
+   	font-size: 40px;
+   }
+
+
+   .button{
+  width:90px;
+   	font-size: 60px;
+   margin: 15px 8px;
+
+   }
+
+   .buttoncontainer{
+   	display:flex;
+	justify-content: center;
+	flex-wrap: wrap;
+   }
+
+</style>
+<body>
+
+
+	<div class = "calculator">
+
+<input type="text" id="display" readonly>
+
+
+<div class="buttoncontainer">
+	
+<button class="button" onclick="currentvalue = currentvalue + '1';
+       document.querySelector('#display').value = currentvalue;
+
+
+">1</button>
+<button class="button" onclick="currentvalue = currentvalue + '2';
+       document.querySelector('#display').value = currentvalue;"
+
+>2</button>
+<button class="button" onclick="currentvalue = currentvalue + '3';
+       document.querySelector('#display').value = currentvalue;"
+
+>3</button>
+<button class="button" onclick="currentvalue = currentvalue + '4';
+       document.querySelector('#display').value = currentvalue;"
+
+>4</button>
+<button class="button" onclick="currentvalue = currentvalue + '5';
+       document.querySelector('#display').value = currentvalue;"
+
+>5</button>
+<button class="button" onclick="currentvalue = currentvalue + '6';
+       document.querySelector('#display').value = currentvalue;"
+
+>6</button>
+<button class="button" onclick="currentvalue = currentvalue + '7';
+       document.querySelector('#display').value = currentvalue;"
+
+>7</button>
+<button class="button" onclick="currentvalue = currentvalue + '8';
+       document.querySelector('#display').value = currentvalue;"
+
+>8</button>
+<button class="button" onclick="currentvalue = currentvalue + '9';
+       document.querySelector('#display').value = currentvalue;"
+
+>9</button>
+<button class="button" onclick="currentvalue = currentvalue + '0';
+       document.querySelector('#display').value = currentvalue;"
+
+>0</button>
+<button class="button" onclick="currentvalue = '';
+       document.querySelector('#display').value = currentvalue;"
+
+>C</button>
+<button class="button" onclick="currentvalue = currentvalue + '+';
+       document.querySelector('#display').value = currentvalue;"
+
+>+</button>
+<button class="button" onclick="currentvalue = currentvalue + '-';
+       document.querySelector('#display').value = currentvalue;"
+
+>-</button>
+<button class="button" onclick="currentvalue = currentvalue + '*';
+       document.querySelector('#display').value = currentvalue;"
+
+>*</button>
+<button class="button" onclick="currentvalue = currentvalue + '/';
+       document.querySelector('#display').value = currentvalue;"
+
+>/</button>
+
+<button class="button" onclick="currentvalue = eval(currentvalue);
+       document.querySelector('#display').value = currentvalue;"
+
+>=</button>
+
+</div>
+
+
+
+
+
+
+		
+
+
+	</div>
+
+<!-- <pre><code>
+	
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculator</title>
+    <style>
+        .calculator {
+            width: 50%;
+            height: 400px;
+            border: 1px solid black;
+            margin: 0 auto;
+        }
+        
+        #display {
+            width: 90%;
+            margin: 15px auto;
+            display: block;
+            font-size: 40px;
+        }
+        
+        .button {
+            width: 90px;
+            font-size: 60px;
+            margin: 15px 8px;
+        }
+        
+        .buttoncontainer {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" id="display" readonly>
+        
+        <div class="buttoncontainer" id="buttons">
+            <!-- Buttons will be added by JavaScript -->
+        </div>
+    </div>
+
+    <script>
+        let currentValue = '';
+        const display = document.querySelector('#display');
+        const buttonsContainer = document.querySelector('#buttons');
+        
+        // Define all calculator buttons
+        const buttonData = [
+            '1', '2', '3', '4',
+            '5', '6', '7', '8',
+            '9', '0', 'C', '+',
+            '-', '*', '/', '='
+        ];
+        
+        // Create buttons dynamically
+        buttonData.forEach(symbol => {
+            const button = document.createElement('button');
+            button.className = 'button';
+            button.textContent = symbol;
+            
+            // Add click handler
+            button.onclick = () => handleButtonClick(symbol);
+            
+            buttonsContainer.appendChild(button);
+        });
+        
+        // Handle button clicks
+        function handleButtonClick(symbol) {
+            if (symbol === 'C') {
+                // Clear button
+                currentValue = '';
+            } else if (symbol === '=') {
+                // Equals button - calculate result
+                try {
+                    currentValue = eval(currentValue).toString();
+                } catch {
+                    currentValue = 'Error';
+                }
+            } else {
+                // Number or operator button
+                currentValue += symbol;
+            }
+            
+            display.value = currentValue;
+        }
+        
+        // Initialize display
+        display.value = currentValue;
+    </script>
+</body>
+</html>
+</code>
+</pre> -->
+
+	<script>
+		
+       let currentvalue = '';
+       document.querySelector('#display').value = currentvalue;
+	</script>
+
+</body>
+</html>
